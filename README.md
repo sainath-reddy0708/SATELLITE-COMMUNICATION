@@ -49,6 +49,9 @@ satellite-communication/
 │   └── sample_output.txt
 ├── tests/
 │   └── testbench.sql
+│
+├── docs/
+      └── working_principle.md
 ├── README.md
 └── LICENSE
 ```
