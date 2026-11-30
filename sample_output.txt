@@ -1,0 +1,24 @@
+SATELLITE COMMUNICATION SYSTEM
+
+Satellite Records: 3
+Ground Station Records: 3
+Communication Sessions: 3
+Telemetry Records: 3
+
+Satellite Name    Signal Strength
+----------------------------------
+GSAT-1            85.5
+INSAT-3D          90.2
+Cartosat-2        78.5
+
+Average Signal Strength: 84.73
+
+TESTBENCH RESULTS
+-----------------
+Satellite Test:       PASS
+Ground Station Test:  PASS
+Communication Test:   PASS
+Telemetry Test:       PASS
+Relationship Test:    PASS
+
+Overall Status: PASS
